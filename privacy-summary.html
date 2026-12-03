@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ConfiCall Privacy Summary - How we handle your personal information" />
+  <title>Privacy Summary - ConfiCall Legal Center</title>
+  <link rel="icon" type="image/png" href="playstore-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root {
+      --policy-bg:#f2f5fb;--policy-surface:#fff;--policy-ink:#14213d;
+      --policy-muted:#55627f;--policy-line:#d9e0ee;--policy-brand:#2437a8;
+      --policy-ok:#13885a;
+    }
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{background:var(--policy-bg);color:var(--policy-ink)}
+    header{background:rgba(242,245,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--policy-line)}
+    .header-content{max-width:1160px}
+    .header-progress{position:absolute;left:0;top:0;height:3px;width:100%;background:var(--policy-ok);transform:scaleX(var(--progress,0));transform-origin:left}
+    .container{max-width:1160px;padding:34px 22px 20px}
+    .breadcrumbs{display:inline-flex;animation:summary-rise .8s cubic-bezier(.2,.7,.2,1) both;margin-bottom:18px}
+    .breadcrumbs a{color:var(--policy-brand);font-weight:500;transition:transform .25s}
+    .breadcrumbs a:hover{transform:translateX(-5px)}
+    h1{max-width:18ch;font-size:clamp(34px,5.4vw,56px);line-height:1.05;animation:summary-rise .8s .08s cubic-bezier(.2,.7,.2,1) both}
+    .nav-row{display:flex;gap:8px;flex-wrap:wrap;width:max-content;max-width:100%;padding:5px;margin-top:22px;background:var(--policy-surface);border:1px solid var(--policy-line);border-radius:99px}
+    .nav-button{padding:9px 20px;border:0;border-radius:99px;color:var(--policy-muted);transition:background .25s,color .25s,transform .2s}
+    .nav-button:hover{transform:translateY(-1px);color:var(--policy-ink)}
+    .nav-button.active{background:var(--policy-ok);color:#fff}
+    .policy-meta{display:flex;gap:28px;flex-wrap:wrap;margin:24px 0 8px;padding:14px 0;border-block:1px solid var(--policy-line);color:var(--policy-muted);font-size:15px}
+    .policy-meta p{margin:0}.policy-meta strong{color:var(--policy-ink);font-weight:500}
+    .policy-meta p::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--policy-ok);margin-right:9px;animation:summary-pulse 2.4s infinite}
+    .main-content.privacy-summary-page{background:var(--policy-surface);border:1px solid var(--policy-line);border-radius:22px;padding:30px 32px;margin:28px 0 20px;min-height:400px;opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+    .main-content.privacy-summary-page.in{opacity:1;transform:none}
+    .privacy-summary-page h2{display:flex;gap:12px;align-items:center;margin-top:0;font-size:26px;line-height:1.2}
+    .privacy-summary-page h2::before{content:"";width:5px;height:24px;border-radius:3px;background:var(--policy-ok)}
+    .privacy-summary-page p,.privacy-summary-page ul{color:var(--policy-muted);max-width:72ch}.privacy-summary-page li::marker{color:var(--policy-ok)}
+    .policy-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;padding:18px 0 56px;border:0}
+    .policy-nav-prev,.policy-nav-next,.policy-nav-center{padding:14px 20px;border-radius:16px;background:var(--policy-surface);border:1px solid var(--policy-line);transition:transform .25s,border-color .25s}
+    .policy-nav-prev{text-align:left}.policy-nav-next{text-align:right}.policy-nav-center{text-align:center;background:var(--policy-brand);border-color:var(--policy-brand)}.policy-nav-center a{color:#fff}
+    .policy-nav-prev:hover,.policy-nav-next:hover{transform:translateY(-3px);border-color:var(--policy-brand)}
+    footer{background:var(--policy-surface);border-top:1px solid var(--policy-line)}.footer-content{max-width:1160px;grid-template-columns:repeat(4,1fr)}
+    @keyframes summary-rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes summary-pulse{50%{box-shadow:0 0 0 6px transparent;opacity:.5}0%{box-shadow:0 0 0 0 var(--policy-ok)}}
+    @media(max-width:768px){.container{padding:34px 16px 20px}.nav-row{border-radius:22px;width:100%}.nav-button{flex:1 1 100%;text-align:center}.main-content.privacy-summary-page{padding:24px 20px}.policy-nav{grid-template-columns:1fr}.policy-nav-prev,.policy-nav-next,.policy-nav-center{text-align:center}.footer-content{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.main-content.privacy-summary-page{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-progress" id="summary-progress"></div>
+    <div class="header-content">
+      <a href="index.html" class="logo">
+        <img src="playstore-icon.png" alt="ConfiCall" class="logo-icon" />
+        ConfiCall
+      </a>
+      <div class="nav-header">
+        <a href="index.html">Legal Center</a>
+        <span> / Privacy</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+      <a href="index.html">← Back to Legal Center</a>
+    </div>
+
+    <!-- Page Title -->
+    <h1>Privacy Summary</h1>
+
+    <!-- Navigation Row -->
+    <div class="nav-row">
+      <a href="privacy-summary.html" class="nav-button active">Privacy Summary</a>
+      <a href="privacy-policy.html" class="nav-button">Privacy &amp; Policy</a>
+      <a href="terms.html" class="nav-button">Terms & Conditions</a>
+      <a href="business.html" class="nav-button">Business Policy</a>
+    </div>
+
+    <!-- Metadata -->
+    <div class="policy-meta">
+      <p><strong>Effective Date:</strong> 28/09/2026</p>
+      <p><strong>Last Updated:</strong> 28/09/2026</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content privacy-summary-page">
+      <h2>Privacy Summary</h2>
+
+      <p>
+        <strong>At ConfiCall, we respect your privacy and believe you should understand how your information is collected,
+        used, and protected. This Privacy Summary provides a simple overview of our privacy practices and the information
+        processed when you use ConfiCall.</strong>
+      </p>
+
+      <p>
+        <strong>Caller identification and calling-related functionality require the relevant permissions on your device</strong>
+        to provide these features.
+      </p>
+
+      <h3>Permissions at a Glance</h3>
+      <ul>
+        <li><strong>Contacts:</strong> READ_CONTACTS can match callers to names and photos in your phonebook. WRITE_CONTACTS can modify contacts, but the current reviewed app flow does not appear to use contact-writing features.</li>
+        <li><strong>Calling and call history:</strong> CALL_PHONE can place a call when you choose a call action; READ_PHONE_STATE can support call-state detection; READ_CALL_LOG can access call records. These do not provide call audio or recording by themselves.</li>
+        <li><strong>Notifications:</strong> POST_NOTIFICATIONS lets ConfiCall show its own notifications. Notification Listener access is separate and, when enabled by you in Android Settings, may expose notification content from other apps.</li>
+        <li><strong>Internet:</strong> INTERNET allows ConfiCall to communicate with online services; it does not by itself grant access to sensitive device data.</li>
+        <li><strong>Caller popups:</strong> SYSTEM_ALERT_WINDOW is special Android access that may let ConfiCall display caller information over other apps; it does not by itself let ConfiCall read those apps' content.</li>
+        <li><strong>Android calling roles:</strong> Call Screening can evaluate incoming calls, and the Default Dialer role can route supported phone-app functions through ConfiCall. You must explicitly select ConfiCall for either role. Neither role automatically provides call audio or recording.</li>
+      </ul>
+      <p>
+        Android controls the access available for each permission or role, and capabilities can vary by device and
+        Android version. You can manage permissions, special access, and roles in Android settings.
+      </p>
+
+      <p>
+        <strong>Location-based services, business discovery, and service requests do not require device location permission.</strong>
+        These features use the information you provide within ConfiCall, such as selected locations, business details,
+        or service requirements.
+      </p>
+
+      <p>
+        ConfiCall processes information such as <strong>account and profile details, business information, device and
+        call-related information, location information provided through the application, service requests, ratings and
+        feedback, and information related to your use of the application.</strong> We use this information to provide and
+        improve caller identification, connect users with businesses and service providers, maintain platform security,
+        prevent fraud and misuse, provide relevant experiences, and support advertising and other legitimate business
+        operations.
+      </p>
+
+      <p>
+        For businesses and service providers, information provided when creating or managing a business or service profile
+        is displayed to users as part of ConfiCall's business discovery and service features. Users should provide only
+        information they are authorized to share.
+      </p>
+
+      <p>
+        <strong>ConfiCall is intended for users who are legally permitted to use the application and enter into a binding
+        agreement under applicable law. ConfiCall does knowingly permit children to use the application where permitted
+        by applicable law and with any required parental or guardian consent.</strong>
+      </p>
+
+      <p>
+        Your privacy choices and the availability of certain features depend on your device, operating system,
+        permissions, location, and applicable laws. You can manage device permissions through your device settings and,
+        where available, through ConfiCall's settings.
+      </p>
+
+      <p>
+        This Privacy Summary is provided for convenience and does not replace the full <strong>ConfiCall Privacy Policy.</strong>
+        The full Privacy Policy explains in greater detail what information we collect, why we process it, how we share
+        it, how we protect it, your rights and choices, data retention, advertising, business information, and other
+        privacy practices.
+      </p>
+
+      <p>
+        <strong>Please read the full ConfiCall Privacy Policy before using the application.</strong>
+      </p>
+
+      <p>
+        <strong>Your privacy matters to us. We aim to make ConfiCall useful while maintaining responsible and transparent
+        data protection practices.</strong>
+      </p>
+    </div>
+
+    <!-- Policy Navigation -->
+    <div class="policy-nav">
+      <a href="index.html" class="policy-nav-prev">← Back to Legal Center</a>
+      <div class="policy-nav-center">
+        <a href="privacy-summary.html">Privacy Summary</a> •
+        <a href="privacy-policy.html">Full Policy</a>
+      </div>
+      <a href="privacy-policy.html" class="policy-nav-next">Full Privacy Policy →</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>ConfiCall</h4>
+        <ul>
+          <li><a href="#">Caller Identification</a></li>
+          <li><a href="#">Business Discovery</a></li>
+          <li><a href="#">Local Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy-summary.html">Privacy Summary</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Support</a></li>
+          <li><a href="#">File Complaint</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Company</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 ConfiCall. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var content = document.querySelector(".privacy-summary-page");
+      var progress = document.querySelector("#summary-progress");
+
+      if ("IntersectionObserver" in window && content) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              content.classList.add("in");
+              observer.unobserve(content);
+            }
+          });
+        }, { threshold:.08 });
+        observer.observe(content);
+      } else if (content) {
+        content.classList.add("in");
+      }
+
+      function updateProgress() {
+        if (!progress) return;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.setProperty("--progress", max > 0 ? Math.min(1, window.scrollY / max) : 0);
+      }
+      addEventListener("scroll", updateProgress, { passive:true });
+      updateProgress();
+    })();
+  </script>
+  <script src="page-transition.js"></script>
+</body>
+</html>

@@ -1,0 +1,635 @@
+/* ============================================
+   ConfiCall Legal Center - Global Styles
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-green: #2ecc71;
+  --light-green: #d5f4e6;
+  --medium-green: #66d99e;
+  --dark-text: #1a1a1a;
+  --light-text: #4a4a4a;
+  --border-color: #e0e0e0;
+  --background: #f8f9fa;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  color: var(--dark-text);
+  background-color: var(--background);
+  line-height: 1.6;
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--dark-text);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  color: var(--dark-text);
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: var(--dark-text);
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: var(--light-text);
+  line-height: 1.8;
+}
+
+small {
+  font-size: 14px;
+  color: #888;
+}
+
+/* ============================================
+   Layout
+   ============================================ */
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-green);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 50px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.nav-header {
+  font-size: 14px;
+  color: var(--light-text);
+}
+
+.nav-header a {
+  color: var(--primary-green);
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+.nav-header a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.container-wide {
+  max-width: 100%;
+  padding: 60px 20px;
+}
+
+/* ============================================
+   Welcome/Greeting Section
+   ============================================ */
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.welcome-section h1 {
+  color: var(--primary-green);
+  margin-bottom: 16px;
+}
+
+.welcome-subtitle {
+  font-size: 18px;
+  color: var(--light-text);
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* ============================================
+   Policy Cards Grid
+   ============================================ */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 28px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  border-color: var(--primary-green);
+  box-shadow: 0 4px 12px rgba(46, 204, 113, 0.15);
+  transform: translateY(-2px);
+}
+
+.card-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--light-text);
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.card-link {
+  display: inline-block;
+  color: var(--primary-green);
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.card-link:hover {
+  color: var(--medium-green);
+}
+
+/* ============================================
+   Navigation Bar (Row Options)
+   ============================================ */
+
+.nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 40px 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.nav-button {
+  background-color: var(--light-green);
+  color: var(--dark-text);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-button:hover {
+  background-color: var(--medium-green);
+  color: #ffffff;
+}
+
+.nav-button.active {
+  background-color: var(--primary-green);
+  color: #ffffff;
+}
+
+/* ============================================
+   Content Layout
+   ============================================ */
+
+.content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 40px;
+}
+
+.main-content {
+  min-height: 400px;
+}
+
+/* ============================================
+   Table of Contents (Sidebar)
+   ============================================ */
+
+.toc-sidebar {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 24px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.toc-sidebar h3 {
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: var(--primary-green);
+}
+
+.toc-list {
+  list-style: none;
+}
+
+.toc-list li {
+  margin-bottom: 12px;
+}
+
+.toc-list a {
+  color: var(--light-text);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  display: block;
+  padding: 4px 8px;
+}
+
+.toc-list a:hover {
+  color: var(--primary-green);
+}
+
+.toc-list a.active {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+/* Mobile TOC Toggle */
+.toc-toggle {
+  display: none;
+  background-color: var(--primary-green);
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* ============================================
+   Notice Boxes
+   ============================================ */
+
+.notice {
+  background-color: var(--light-green);
+  border-left: 4px solid var(--primary-green);
+  padding: 16px;
+  border-radius: 4px;
+  margin: 24px 0;
+}
+
+.notice strong {
+  color: var(--primary-green);
+}
+
+/* ============================================
+   Breadcrumbs
+   ============================================ */
+
+.breadcrumbs {
+  font-size: 14px;
+  color: var(--light-text);
+  margin-bottom: 24px;
+}
+
+.breadcrumbs a {
+  color: var(--primary-green);
+  text-decoration: none;
+  margin: 0 4px;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   Policy Metadata
+   ============================================ */
+
+.policy-meta {
+  background-color: var(--light-green);
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.policy-meta p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.policy-meta p:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================
+   Search Box
+   ============================================ */
+
+.search-box {
+  margin: 32px 0;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+}
+
+.search-results {
+  margin-top: 20px;
+  display: none;
+}
+
+.search-results.active {
+  display: block;
+}
+
+.search-result-item {
+  background: #f5f5f5;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-result-item:hover {
+  background: var(--light-green);
+}
+
+/* ============================================
+   Navigation Links
+   ============================================ */
+
+.policy-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 48px 0 32px 0;
+  padding: 24px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.policy-nav-prev,
+.policy-nav-next {
+  color: var(--primary-green);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.policy-nav-prev:hover,
+.policy-nav-next:hover {
+  color: var(--medium-green);
+}
+
+.policy-nav-center {
+  color: var(--light-text);
+}
+
+.policy-nav-center a {
+  color: var(--primary-green);
+  text-decoration: none;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+footer {
+  background-color: #ffffff;
+  border-top: 1px solid var(--border-color);
+  padding: 48px 20px 32px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+}
+
+.footer-section h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--dark-text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-section {
+  text-align: center;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section li {
+  margin-bottom: 12px;
+}
+
+.footer-section a {
+  color: var(--light-text);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: var(--primary-green);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-color);
+  font-size: 14px;
+  color: var(--light-text);
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 40px 16px;
+  }
+
+  .content-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .toc-sidebar {
+    position: static;
+    margin-bottom: 32px;
+  }
+
+  .toc-toggle {
+    display: block;
+    width: 100%;
+  }
+
+  .toc-sidebar.hidden {
+    display: none;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-row {
+    flex-direction: column;
+  }
+
+  .nav-button {
+    width: 100%;
+  }
+
+  .welcome-section h1 {
+    font-size: 28px;
+  }
+
+  .policy-nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .policy-nav-prev,
+  .policy-nav-next {
+    font-size: 14px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .cards-grid {
+    gap: 16px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card-icon {
+    font-size: 36px;
+  }
+
+  .container {
+    padding: 20px 12px;
+  }
+}

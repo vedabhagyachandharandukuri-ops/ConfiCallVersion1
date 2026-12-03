@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ConfiCall Privacy Policy - Complete information about data collection, use, and protection" />
+  <title>Privacy Policy - ConfiCall Legal Center</title>
+  <link rel="icon" type="image/png" href="playstore-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root {
+      --policy-bg:#f2f5fb;--policy-surface:#fff;--policy-ink:#14213d;
+      --policy-muted:#55627f;--policy-line:#d9e0ee;--policy-brand:#2437a8;
+      --policy-ok:#13885a;--policy-ok-soft:#dcf4e9;
+    }
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{background:var(--policy-bg);color:var(--policy-ink)}
+    header{background:rgba(242,245,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--policy-line)}
+    .header-content{max-width:1160px}
+    .header-progress{position:absolute;left:0;top:0;height:3px;width:100%;background:var(--policy-ok);transform:scaleX(var(--progress,0));transform-origin:left}
+    .container{max-width:1160px;padding:34px 22px 20px}
+    .breadcrumbs{display:inline-flex;animation:policy-rise .8s cubic-bezier(.2,.7,.2,1) both;margin-bottom:18px}
+    .breadcrumbs a{color:var(--policy-brand);font-weight:500;transition:transform .25s}
+    .breadcrumbs a:hover{transform:translateX(-5px)}
+    h1{max-width:18ch;font-size:clamp(34px,5.4vw,56px);line-height:1.05;animation:policy-rise .8s .08s cubic-bezier(.2,.7,.2,1) both}
+    .nav-row{display:flex;gap:8px;flex-wrap:wrap;width:max-content;max-width:100%;padding:5px;margin-top:22px;background:var(--policy-surface);border:1px solid var(--policy-line);border-radius:99px}
+    .nav-button{padding:9px 20px;border:0;border-radius:99px;color:var(--policy-muted);transition:background .25s,color .25s,transform .2s}
+    .nav-button:hover{transform:translateY(-1px);color:var(--policy-ink)}
+    .nav-button.active{background:var(--policy-ok);color:#fff}
+    .policy-meta{display:flex;gap:28px;flex-wrap:wrap;margin:24px 0 8px;padding:14px 0;border-block:1px solid var(--policy-line);color:var(--policy-muted);font-size:15px}
+    .policy-meta p{margin:0}.policy-meta strong{color:var(--policy-ink);font-weight:500}
+    .policy-meta p::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--policy-ok);margin-right:9px;animation:policy-pulse 2.4s infinite}
+    .search-box{margin:20px 0}
+    .content-wrapper{display:grid;grid-template-columns:280px minmax(0,1fr);grid-template-areas:"side main";gap:48px;padding:28px 0 20px}
+    .main-content{grid-area:main;min-height:400px}
+    .toc-sidebar{grid-area:side;background:var(--policy-surface);border:1px solid var(--policy-line);border-radius:22px;padding:18px 10px 12px;height:fit-content;position:sticky;top:100px}
+    .toc-toggle{display:none}.toc-sidebar h3{font-size:17px;color:var(--policy-ink);margin:0 0 8px 14px}
+    .toc-list li{margin:0}.toc-list a{display:block;padding:6px 14px;border-left:3px solid transparent;border-radius:0 10px 10px 0;color:var(--policy-muted);transition:background .25s,color .25s,border-color .25s,padding-left .25s}
+    .toc-list a:hover{color:var(--policy-ink);padding-left:19px}.toc-list a.active{color:var(--policy-ok);border-color:var(--policy-ok);background:var(--policy-ok-soft);font-weight:600;padding-left:19px}
+    .policy-section{background:var(--policy-surface);border:1px solid var(--policy-line);border-radius:22px;padding:30px 32px;margin-bottom:18px;opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+    .policy-section.in{opacity:1;transform:none}.policy-section h2{display:flex;gap:12px;align-items:center;margin-top:0;font-size:26px;line-height:1.2}
+    .policy-section h2::before{content:"";width:5px;height:24px;border-radius:3px;background:var(--policy-brand);transition:height .4s}.policy-section.active h2::before{background:var(--policy-ok)}
+    .policy-section p,.policy-section ul{color:var(--policy-muted);max-width:72ch}.policy-section li::marker{color:var(--policy-ok)}
+    .policy-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;padding:18px 0 56px;border:0}
+    .policy-nav-prev,.policy-nav-next,.policy-nav-center{padding:14px 20px;border-radius:16px;background:var(--policy-surface);border:1px solid var(--policy-line);transition:transform .25s,border-color .25s}
+    .policy-nav-prev{text-align:left}.policy-nav-next{text-align:right}.policy-nav-center{text-align:center;background:var(--policy-brand);border-color:var(--policy-brand)}.policy-nav-center a{color:#fff}
+    .policy-nav-prev:hover,.policy-nav-next:hover{transform:translateY(-3px);border-color:var(--policy-brand)}
+    footer{background:var(--policy-surface);border-top:1px solid var(--policy-line)}.footer-content{max-width:1160px;grid-template-columns:repeat(4,1fr)}
+    @keyframes policy-rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes policy-pulse{50%{box-shadow:0 0 0 6px transparent;opacity:.5}0%{box-shadow:0 0 0 0 var(--policy-ok)}}
+    @media(max-width:768px){.container{padding:34px 16px 20px}.nav-row{border-radius:22px;width:100%}.nav-button{flex:1 1 100%;text-align:center}.content-wrapper{grid-template-columns:1fr;grid-template-areas:"side" "main";gap:18px}.toc-sidebar{position:static;margin:0;border-radius:22px}.toc-toggle{display:block;width:100%;text-align:left;background:none;border:0;color:var(--policy-ink);font-weight:700;padding:6px 12px}.toc-sidebar h3{display:none}.toc-list{display:none}.toc-sidebar.open .toc-list{display:block}.policy-section{padding:24px 20px}.policy-nav{grid-template-columns:1fr}.policy-nav-prev,.policy-nav-next,.policy-nav-center{text-align:center}.footer-content{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.policy-section{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-progress" id="policy-progress"></div>
+    <div class="header-content">
+      <a href="index.html" class="logo">
+        <img src="playstore-icon.png" alt="ConfiCall" class="logo-icon" />
+        ConfiCall
+      </a>
+      <div class="nav-header">
+        <a href="index.html">Legal Center</a>
+        <span> / Privacy</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+      <a href="index.html">← Back to Legal Center</a>
+    </div>
+
+    <!-- Page Title -->
+    <h1>Privacy Policy</h1>
+
+    <!-- Navigation Row -->
+    <div class="nav-row">
+      <a href="privacy-summary.html" class="nav-button">Privacy Summary</a>
+      <a href="privacy-policy.html" class="nav-button active">Privacy Policy</a>
+      <a href="terms.html" class="nav-button">Terms Services</a>
+      <a href="business.html" class="nav-button">Business Provider</a>
+    </div>
+
+    <!-- Metadata -->
+    <div class="policy-meta">
+      <p><strong>Effective Date:</strong> 28/09/2026</p>
+      <p><strong>Last Updated:</strong> 28/09/2026</p>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <input type="text" placeholder="🔍 Search this policy..." />
+      <div class="search-results"></div>
+    </div>
+
+    <!-- Content Wrapper with TOC -->
+    <div class="content-wrapper">
+      <!-- Main Content -->
+      <div id="main-content" class="main-content">
+        <h2>ConfiCall Privacy Policy</h2>
+
+        <p><strong>Effective Date:</strong> 28/09/2026</p>
+        <p><strong>Last Updated:</strong> 28/09/2026</p>
+
+        <p>
+          ConfiCall ("ConfiCall", "we", "us", or "our") respects your privacy and is committed to protecting the
+          information associated with your use of the ConfiCall application and related services.
+        </p>
+
+        <p>
+          ConfiCall is designed to connect people with callers, businesses, and service providers through features such
+          as caller identification, business discovery, service requests, profiles, ratings, and related communication
+          functionality.
+        </p>
+
+        <p>
+          This Privacy Policy explains what information we collect, how we use it, when we share it, how we protect it,
+          and the choices available to you.
+        </p>
+
+        <p>By using ConfiCall, you acknowledge that you have read and understood this Privacy Policy.</p>
+
+        <h2 id="information-we-collect">1. Information We Collect</h2>
+        <p>
+          The information processed by ConfiCall depends on the features you use, your device, the permissions you
+          provide, and the information you choose to submit.
+        </p>
+        <p>We collect or process the following categories of information:</p>
+
+        <h3>1.1 Account and Profile Information</h3>
+        <p>This can include:</p>
+        <ul>
+          <li>Name</li>
+          <li>Phone number</li>
+          <li>Account information</li>
+          <li>Profile information</li>
+          <li>Login and authentication information</li>
+          <li>User preferences</li>
+          <li>Information voluntarily added to your profile</li>
+        </ul>
+
+        <h3>1.2 Call and Device Information</h3>
+        <p>When you use caller identification and related calling functionality, ConfiCall processes information necessary to provide those features.</p>
+        <ul>
+          <li>Phone numbers involved in calling activity</li>
+          <li>Incoming, outgoing, or missed-call information</li>
+          <li>Call-related date and time information</li>
+          <li>Call status or type</li>
+          <li>Device information</li>
+          <li>Operating-system information</li>
+          <li>Application version</li>
+          <li>Technical and diagnostic information</li>
+        </ul>
+        <p>The exact information processed depends on the Android functionality and permissions used by the version of ConfiCall installed on your device.</p>
+
+        <h3>1.3 Location Information</h3>
+        <p>ConfiCall's location-based services, business discovery, and service requests do not require device location permission.</p>
+        <ul>
+          <li>City</li>
+          <li>State</li>
+          <li>Area</li>
+          <li>Locality</li>
+          <li>Selected service location</li>
+          <li>Business location provided by a business</li>
+        </ul>
+
+        <h3>1.4 Business and Service Information</h3>
+        <p>Businesses and service providers can provide information such as:</p>
+        <ul>
+          <li>Business name</li>
+          <li>Service-provider name</li>
+          <li>Business category</li>
+          <li>Phone number</li>
+          <li>Business location</li>
+          <li>Services offered</li>
+          <li>Website</li>
+          <li>Operating information</li>
+          <li>Business description</li>
+          <li>Verification information</li>
+          <li>Ratings and reviews</li>
+          <li>Other permitted business information</li>
+        </ul>
+
+        <h3>1.5 Service Request Information</h3>
+        <p>When you request a service through ConfiCall, we process information necessary to connect your request with appropriate service providers.</p>
+        <ul>
+          <li>Requested service</li>
+          <li>Service location</li>
+          <li>Request details</li>
+          <li>Preferred timing</li>
+          <li>Request status</li>
+          <li>Provider responses</li>
+          <li>Completion information</li>
+          <li>Ratings and feedback</li>
+        </ul>
+
+        <h3>1.6 Usage and Technical Information</h3>
+        <p>We can process technical information relating to your use of ConfiCall, such as:</p>
+        <ul>
+          <li>Application activity</li>
+          <li>Device type</li>
+          <li>Operating system</li>
+          <li>Application version</li>
+          <li>Crash information</li>
+          <li>Performance information</li>
+          <li>Security-related information</li>
+          <li>Network-related technical information</li>
+        </ul>
+
+        <h2 id="permissions">2. Permissions</h2>
+        <p>ConfiCall requests permissions only when they are required for a particular feature.</p>
+
+        <h3>Caller Identification and Calling-Related Functionality</h3>
+        <p>
+          Caller identification and calling-related functionality require the relevant Android permissions and system
+          capabilities. The permissions required can depend on the exact implementation of the ConfiCall version installed
+          on your device.
+        </p>
+        <p>You can manage device permissions through your Android device settings where Android provides that control.</p>
+
+        <h3>Android Permission and System Access Details</h3>
+        <p>
+          The permissions and system roles used by ConfiCall can depend on the features you choose and the Android
+          version on your device. The following explains what these permissions and roles can allow.
+        </p>
+
+        <h4>READ_CONTACTS — Read Contacts</h4>
+        <p>
+          This permission allows ConfiCall to read contacts saved on your device so it can check whether an incoming
+          phone number belongs to someone in your contacts and, where available, show their name or contact photo.
+          For example, if you have Rahul saved with the number 9876543210, caller identification may show “Rahul” when
+          that number calls.
+        </p>
+        <ul>
+          <li>ConfiCall may access multiple contacts when searching for a matching phone number.</li>
+          <li>This permission does not by itself allow ConfiCall to edit or delete contacts.</li>
+          <li>It does not provide access to WhatsApp, SMS, email, or social-media contacts unless those contacts are also available through Android's Contacts Provider.</li>
+          <li>Contact information should only be used for the functionality explained to you. If it is sent to a server, that should be disclosed in this Privacy Policy.</li>
+          <li>If you deny this permission, ConfiCall may not be able to identify callers using names or photos from your contacts.</li>
+        </ul>
+
+        <h4>WRITE_CONTACTS — Modify Contacts</h4>
+        <p>
+          This permission is declared in the app's Android manifest and can allow an app to add, edit, or delete
+          contacts. Based on the code reviewed, no active contact-writing functionality was found, and the current
+          app flow does not appear to add contacts, change contact names or phone numbers, or delete contacts.
+        </p>
+        <ul>
+          <li>WRITE_CONTACTS is different from READ_CONTACTS: it can allow modification of contact information.</li>
+          <li>The current reviewed code does not appear to perform contact-writing operations.</li>
+          <li>If contact modification is not needed by the final application, this sensitive permission should be considered for removal from the production manifest.</li>
+        </ul>
+
+        <h4>CALL_PHONE — Make Phone Calls</h4>
+        <p>
+          This permission allows ConfiCall to start a phone call directly, for example when you tap a Call button for a
+          service provider. The selected phone number is sent to Android's calling system to initiate the call.
+        </p>
+        <ul>
+          <li>It allows the app to initiate a call using the device's cellular calling functionality, normally after you choose a call option.</li>
+          <li>It does not by itself provide access to conversation audio or tell the app what callers are saying.</li>
+          <li>ConfiCall should not use it to make unexpected calls without a legitimate user-facing reason, and you should be able to understand when a call is about to start.</li>
+          <li>If you deny this permission, ConfiCall may still display a phone number but cannot directly place a call through the protected phone-call API.</li>
+        </ul>
+
+        <h4>READ_PHONE_STATE — Read Phone Status</h4>
+        <p>
+          This permission can provide information about certain telephony state changes, such as an incoming call,
+          an answered call, an ended call, or whether the phone is idle, ringing, or involved in a call. ConfiCall can
+          use this information to trigger caller-identification functionality at an appropriate time.
+        </p>
+        <ul>
+          <li>The exact information available depends on the Android version, device, APIs, and permissions in use.</li>
+          <li>This permission does not provide the contents of a phone conversation, microphone access, or call recording by itself.</li>
+          <li>If you deny it, active call-state monitoring may not work correctly.</li>
+        </ul>
+
+        <h4>POST_NOTIFICATIONS — Show Notifications</h4>
+        <p>
+          This permission allows ConfiCall to display its own notifications, such as caller-related information or
+          call-status and app updates. On newer Android versions, especially Android 13 and above, the app generally
+          needs your permission before showing notifications.
+        </p>
+        <ul>
+          <li>This permission does not give ConfiCall access to notifications from other applications, including WhatsApp, SMS, banking, or other apps.</li>
+          <li>If you deny it, core calling functionality may still work, but notification-based caller information may not appear.</li>
+          <li>You can control notifications through Android settings. Notifications should avoid unnecessary private information because they may be visible on your lock screen.</li>
+        </ul>
+
+        <h4>READ_CALL_LOG — Read Call History</h4>
+        <p>
+          This permission allows ConfiCall to access information from your phone's call history. Depending on what is
+          queried, this can include phone numbers, incoming, outgoing or missed-call type, call time, call duration,
+          and recent-call information. For example, after a call ends, the app may check a recent call record to
+          determine which number called and how long the call lasted.
+        </p>
+        <ul>
+          <li>Call history can reveal who you communicate with, phone numbers, communication times, call duration, and whether calls were incoming, outgoing, or missed.</li>
+          <li>This permission provides call-log records, not conversation audio or a call recording.</li>
+          <li>ConfiCall should access only information needed for its stated functionality, handle it securely, and not share it unnecessarily with third parties.</li>
+          <li>If you deny it, features that depend on historical call information may not work.</li>
+          <li>Google Play may apply additional requirements to apps requesting call-log access; use must match the app's declared core functionality.</li>
+        </ul>
+
+        <h4>INTERNET — Internet Access</h4>
+        <p>
+          This normal Android permission allows ConfiCall to establish network connections with its backend and
+          third-party services. It may be used for Firebase, authentication, databases, analytics, advertisements
+          where applicable, APIs, loading online information, and sending or receiving application data. Android
+          normally does not show a runtime permission prompt specifically for internet access.
+        </p>
+        <ul>
+          <li>Internet access does not by itself provide access to contacts, photos, the microphone, the camera, or call history; separate permissions are required for many sensitive types of device information.</li>
+          <li>ConfiCall should use secure communication such as HTTPS/TLS when transmitting sensitive information.</li>
+          <li>This Privacy Policy explains important categories of information transmitted to online services.</li>
+        </ul>
+
+        <h4>SYSTEM_ALERT_WINDOW — Display Over Other Apps</h4>
+        <p>
+          This special Android access can allow ConfiCall to display certain interface elements over other applications,
+          such as a floating caller-information popup while you use another app. Android generally requires you to
+          enable it through the “Display over other apps” or “Appear on top” system settings.
+        </p>
+        <ul>
+          <li>ConfiCall cannot silently grant itself this access; Android provides a system setting where you can enable or disable it.</li>
+          <li>An overlay can appear above another app and cover parts of its screen, so it should be used only for a clear and legitimate purpose.</li>
+          <li>This access does not by itself let ConfiCall read the contents of other apps, WhatsApp messages, passwords, banking information, or other app data.</li>
+          <li>If you disable it, the over-the-top caller popup may stop working while other parts of the app may continue to function.</li>
+        </ul>
+
+        <h3>Android System Roles and Special Access</h3>
+
+        <h4>Call Screening Role — Screen Incoming Calls</h4>
+        <p>
+          The Call Screening role allows ConfiCall to interact with incoming calls before or while they are presented
+          to you. It can support caller identification and spam-call handling by identifying an incoming number,
+          checking available caller or spam information, and determining whether a call may be spam. Depending on the
+          implementation and Android rules, it may silence or reject calls that meet the app's screening criteria.
+          For example, if 9876543210 is identified as spam, the screening service can evaluate the call and apply an
+          appropriate screening action.
+        </p>
+        <ul>
+          <li>This is an Android system role, not an ordinary permission. You must explicitly select or grant ConfiCall as the call-screening application through Android's system interface.</li>
+          <li>ConfiCall cannot silently make itself the call-screening application. Android controls which call information is available to the screening service.</li>
+          <li>The role is designed for screening, identifying, or handling unwanted calls. It does not allow ConfiCall to automatically listen to a conversation or provide microphone access or call audio.</li>
+          <li>If you remove the role, ConfiCall's call-screening functionality will no longer work. You can change the selected screening app through Android's phone or settings interface.</li>
+        </ul>
+
+        <h4>Default Dialer Role — Act as the Phone App</h4>
+        <p>
+          The Default Dialer role allows ConfiCall to become your device's default phone or dialer application and
+          participate more deeply in the Android calling experience. It can allow ConfiCall to act as your primary
+          phone app, handle phone-number dialing, provide a phone-call interface, receive Android telecommunication
+          or in-call service callbacks, and manage supported in-call interactions through Android's Telecom framework.
+          When you choose ConfiCall instead of the phone manufacturer's app, Android can route supported phone-app
+          functionality through ConfiCall.
+        </p>
+        <ul>
+          <li>This is a major Android system role. Android requires your explicit approval, and ConfiCall cannot make itself the default phone application without your action.</li>
+          <li>The role can be important when ConfiCall provides its own in-call interface. It does not automatically allow ConfiCall to record every phone conversation.</li>
+          <li>Access to call audio, recording, microphone, and other sensitive functionality is controlled separately by Android and applicable device policies.</li>
+          <li>Exact capabilities vary by Android version, device manufacturer, and implementation of Android's Telecom APIs.</li>
+          <li>If you select another default Phone app, ConfiCall will no longer have the same default-dialer functionality.</li>
+          <li>Because this role affects the core calling experience, ConfiCall should explain why it is requested before asking you to become the default Phone app.</li>
+        </ul>
+
+        <h4>Notification Listener Access — Access Notifications</h4>
+        <p>
+          Notification Listener access allows an application to receive information about notifications generated by
+          other applications. Depending on the notification and Android restrictions, this can include its title,
+          text or content, source application, category, actions, and other metadata. If another application generates
+          a notification, ConfiCall may receive its event through Android's notification-listener framework when you
+          have explicitly enabled this access.
+        </p>
+        <ul>
+          <li>This access is different from POST_NOTIFICATIONS: POST_NOTIFICATIONS allows ConfiCall to show its own notifications, while Notification Listener access can let it receive notifications from other apps.</li>
+          <li>Notifications may contain sensitive information, including private messages, OTP-related information, banking alerts, personal communications, email previews, and social-media notifications.</li>
+          <li>You must explicitly enable this access through Android Settings. ConfiCall cannot silently enable it, and Android provides a dedicated settings screen where you can turn it on or off.</li>
+          <li>Disabling it prevents ConfiCall from receiving notification-listener events.</li>
+          <li>Notification content should not be unnecessarily collected, stored, or transmitted. If notification information is sent to a server or used for analytics, this Privacy Policy should clearly explain that behavior.</li>
+        </ul>
+
+        <h3>Permission Categories and Sensitive Access</h3>
+        <ul>
+          <li>Contact information: READ_CONTACTS reads saved contacts; WRITE_CONTACTS can modify contacts but appears unused in the reviewed code.</li>
+          <li>Calling and phone status: CALL_PHONE can initiate calls; READ_PHONE_STATE relates to call-state information.</li>
+          <li>Call history: READ_CALL_LOG reads recent call records.</li>
+          <li>Notifications: POST_NOTIFICATIONS allows ConfiCall to show its notifications; Notification Listener access can receive notifications generated by other apps.</li>
+          <li>Internet: INTERNET allows communication with online servers and services.</li>
+          <li>Caller popup: SYSTEM_ALERT_WINDOW can display caller-related interface elements over other apps.</li>
+        </ul>
+        <p>
+          READ_CONTACTS, READ_CALL_LOG, READ_PHONE_STATE, SYSTEM_ALERT_WINDOW, and CALL_PHONE deserve especially clear
+          explanations because they relate to personal contacts, call history, phone activity, overlays, and initiating
+          calls. Call Screening, Default Dialer, and Notification Listener access are also system-controlled roles or
+          special access and require clear explanations of their purpose and effects.
+        </p>
+
+        <h3>Location</h3>
+        <p>
+          ConfiCall does not require device location permission for its location-based services, business discovery, or
+          service-request functionality. Users can provide or select relevant location information directly within the
+          application.
+        </p>
+
+        <h3>Other Permissions</h3>
+        <p>If a future ConfiCall feature requires an additional sensitive permission, we will provide the relevant disclosure and request the permission where required.</p>
+
+        <h2 id="account-and-profile-information">3. Account and Profile Information</h2>
+        <p>ConfiCall uses account and profile information to:</p>
+        <ul>
+          <li>Create and maintain your account</li>
+          <li>Authenticate your account</li>
+          <li>Provide profile functionality</li>
+          <li>Enable communication-related features</li>
+          <li>Manage your preferences</li>
+          <li>Provide customer support</li>
+          <li>Maintain platform security</li>
+        </ul>
+        <p>You are responsible for ensuring that the information you provide is accurate and that you have the right to provide information submitted to ConfiCall.</p>
+
+        <h2 id="caller-identification">4. Caller Identification</h2>
+        <p>
+          ConfiCall may provide caller identification when you receive an incoming phone call. When an incoming call is
+          received, ConfiCall may process the calling phone number to determine whether it matches information available
+          in ConfiCall's databases or information stored locally on your device, such as contacts, where applicable.
+        </p>
+        <p>
+          If a match is found, ConfiCall may display the associated name or business information, such as a registered
+          user's name, business name, or other relevant information provided to ConfiCall. If no matching information is
+          available, the caller may be displayed as an unknown number.
+        </p>
+        <p>
+          ConfiCall's caller identification feature is intended to help users understand who is calling before or during
+          a call. ConfiCall does not provide a general-purpose reverse phone-number lookup service that allows users to
+          enter any phone number and obtain private owner information.
+        </p>
+        <p>
+          Caller identification may require processing the incoming phone number on the device and, where necessary,
+          checking ConfiCall's servers or databases. Only information necessary to provide the caller identification
+          feature will be processed for this purpose.
+        </p>
+
+        <h2 id="business-and-service-information">5. Business and Service Information</h2>
+        <p>ConfiCall allows businesses and service providers to create and manage listings.</p>
+        <p>A business can provide information about itself and its services so users can discover and contact the business.</p>
+        <p>Information intentionally submitted as part of a business listing can be displayed to ConfiCall users.</p>
+        <p>Businesses and service providers are responsible for ensuring that the information they submit is accurate, lawful, and authorized for publication.</p>
+        <p>ConfiCall can verify, modify, restrict, or remove business information where necessary to maintain platform quality, security, or compliance.</p>
+
+        <h2 id="service-requests">6. Service Requests</h2>
+        <p>ConfiCall is designed to build a bridge between people requesting services and providers offering those services.</p>
+        <p>When you submit a service request, relevant information is provided to appropriate service providers so they can evaluate and respond to the request.</p>
+        <p>For example: User → Service Request → Relevant Service Provider</p>
+        <p>A provider can accept or decline a request.</p>
+        <p>When a service is completed, users can provide ratings and feedback.</p>
+        <p>ConfiCall does not guarantee the quality, availability, price, safety, or outcome of a service provided by an independent service provider unless expressly stated otherwise.</p>
+
+        <h2 id="ratings-and-feedback">7. Ratings and Feedback</h2>
+        <p>Users can provide ratings and feedback about eligible businesses or service providers.</p>
+        <p>Ratings and feedback can be used to:</p>
+        <ul>
+          <li>Help users evaluate providers</li>
+          <li>Improve marketplace quality</li>
+          <li>Identify service issues</li>
+          <li>Monitor platform performance</li>
+          <li>Detect fraudulent or manipulated activity</li>
+          <li>Improve provider visibility and eligibility where applicable</li>
+        </ul>
+        <p>Users must provide genuine and lawful feedback.</p>
+        <p>ConfiCall can remove ratings or feedback that violate its policies, including fraudulent, abusive, misleading, threatening, or otherwise prohibited content.</p>
+
+        <h2 id="how-we-use-information">8. How We Use Information</h2>
+        <h3>Providing Services</h3>
+        <ul>
+          <li>Caller identification</li>
+          <li>Calling-related functionality</li>
+          <li>Business discovery</li>
+          <li>Service requests</li>
+          <li>Business profiles</li>
+          <li>Provider profiles</li>
+          <li>Ratings and feedback</li>
+          <li>Customer support</li>
+        </ul>
+
+        <h3>Connecting Users and Providers</h3>
+        <p>We use relevant information to connect users with businesses and service providers based on the service or business information provided through ConfiCall.</p>
+
+        <h3>Security and Fraud Prevention</h3>
+        <p>We use information to:</p>
+        <ul>
+          <li>Detect suspicious activity</li>
+          <li>Prevent fraud</li>
+          <li>Prevent abuse</li>
+          <li>Protect accounts</li>
+          <li>Investigate violations</li>
+          <li>Protect users and businesses</li>
+          <li>Maintain platform integrity</li>
+        </ul>
+
+        <h3>Improving ConfiCall</h3>
+        <p>We use appropriate information to:</p>
+        <ul>
+          <li>Improve application performance</li>
+          <li>Fix technical problems</li>
+          <li>Develop features</li>
+          <li>Understand how features are used</li>
+          <li>Improve reliability and usability</li>
+        </ul>
+
+        <h3>Advertising</h3>
+        <p>ConfiCall can display advertising through supported advertising services.</p>
+        <p>Advertising must be implemented in accordance with applicable Google Play policies, advertising requirements, and applicable law.</p>
+        <p>Sensitive call-log information must not be used for advertising where Google Play policy prohibits such use.</p>
+
+        <h3>Legal Requirements</h3>
+        <p>We process and disclose information when required to comply with applicable law, legal processes, valid governmental requests, or to protect legal rights and safety.</p>
+
+        <h2 id="how-we-share-information">9. How We Share Information</h2>
+        <p>ConfiCall does not sell users' personal phone numbers or personal information to third parties.</p>
+        <p>Information can be shared in the following circumstances.</p>
+
+        <h3>9.1 With Businesses and Service Providers</h3>
+        <p>When you voluntarily submit a service request, relevant information can be shared with appropriate service providers so they can respond to your request.</p>
+        <p>For example, a request for an electrician can provide the relevant request details and service location to suitable providers.</p>
+
+        <h3>9.2 Business Listings</h3>
+        <p>Information intentionally submitted by a business for its public ConfiCall listing can be displayed to users.</p>
+
+        <h3>9.3 Service Providers and Technology Partners</h3>
+        <p>ConfiCall can use trusted third-party providers for services such as:</p>
+        <ul>
+          <li>Cloud infrastructure</li>
+          <li>Security</li>
+          <li>Analytics</li>
+          <li>Application operations</li>
+          <li>Customer support</li>
+          <li>Advertising</li>
+          <li>Communication</li>
+          <li>Payment processing where applicable</li>
+        </ul>
+        <p>These providers process information according to their role and applicable agreements.</p>
+
+        <h3>9.4 Legal and Safety Requirements</h3>
+        <p>Information can be disclosed when required by applicable law or when reasonably necessary to:</p>
+        <ul>
+          <li>Respond to lawful requests</li>
+          <li>Protect users</li>
+          <li>Protect ConfiCall</li>
+          <li>Investigate fraud</li>
+          <li>Prevent serious misuse</li>
+          <li>Enforce applicable terms and policies</li>
+        </ul>
+
+        <h2 id="advertising">10. Advertising</h2>
+        <p>ConfiCall can display advertisements to support the operation of the application.</p>
+        <p>Advertisements can appear in appropriate areas of the application without unnecessarily interfering with essential calling functionality.</p>
+        <p>Advertising partner(Google AdMob) can process certain information according to their own privacy policies and applicable requirements.</p>
+        <p>ConfiCall's implementation of advertising will follow applicable Google Play advertising and user-data requirements.</p>
+        <p>We do not use restricted call-log information for advertising where such use is prohibited by Google Play policy.</p>
+
+        <h2 id="data-security-section">11. Data Security</h2>
+        <p>ConfiCall uses appropriate technical and organizational safeguards designed to protect information against:</p>
+        <ul>
+          <li>Unauthorized access</li>
+          <li>Unauthorized disclosure</li>
+          <li>Alteration</li>
+          <li>Loss</li>
+          <li>Misuse</li>
+          <li>Destruction</li>
+        </ul>
+        <p>Security measures can include:</p>
+        <ul>
+          <li>Encryption during transmission</li>
+          <li>Appropriate protection of stored information</li>
+          <li>Authentication</li>
+          <li>Access controls</li>
+          <li>Secure development practices</li>
+          <li>Security monitoring</li>
+          <li>Fraud detection</li>
+          <li>System protection</li>
+          <li>Regular security improvements</li>
+        </ul>
+        <p>We continuously review our security practices as ConfiCall develops.</p>
+        <p>No internet-based service can guarantee absolute security. However, ConfiCall is committed to taking reasonable and appropriate measures to protect information.</p>
+
+        <h2 id="data-retention">12. Data Retention</h2>
+        <p>ConfiCall retains information for the period reasonably necessary to provide the relevant service, maintain security, comply with legal requirements, resolve disputes, enforce agreements, and fulfill legitimate operational requirements.</p>
+        <p>Different categories of information can have different retention periods.</p>
+        <p>When information is no longer required for its intended purpose, ConfiCall will delete, anonymize, or otherwise dispose of it according to applicable requirements and our retention practices.</p>
+        <p>The final published policy should contain the actual retention periods or criteria used by your production systems.</p>
+
+        <h2 id="user-rights-and-choices">13. User Rights and Choices</h2>
+        <p>Depending on applicable law, users can have rights relating to their personal information.</p>
+        <p>These can include the ability to:</p>
+        <ul>
+          <li>Access information associated with their account</li>
+          <li>Correct inaccurate information</li>
+          <li>Update profile information</li>
+          <li>Manage available permissions</li>
+          <li>Manage available privacy settings</li>
+          <li>Request deletion of their account</li>
+          <li>Request deletion of eligible information</li>
+          <li>Object to or restrict certain processing where applicable</li>
+          <li>Submit privacy-related requests</li>
+          <li>Contact ConfiCall regarding privacy concerns</li>
+        </ul>
+        <p>Account deletion should be made available through the application and through an external web mechanism where required by Google Play.</p>
+        <p>Some information can be retained where required by law, security requirements, fraud prevention, dispute resolution, or other legitimate purposes.</p>
+
+        <h2 id="account-deletion">14. Account Deletion</h2>
+        <p>Users can request deletion of their ConfiCall account through the designated account-deletion mechanism.</p>
+        <p>When an account is deleted, ConfiCall will delete or anonymize information eligible for deletion according to its retention practices.</p>
+        <p>Certain information can be retained when necessary to:</p>
+        <ul>
+          <li>Comply with legal obligations</li>
+          <li>Prevent fraud</li>
+          <li>Resolve disputes</li>
+          <li>Maintain security</li>
+          <li>Enforce agreements</li>
+          <li>Protect legitimate rights</li>
+        </ul>
+        <p>The final implementation should provide a clear in-app account deletion path and an external deletion mechanism where required by Google Play.</p>
+
+        <h2 id="childrens-privacy">15. Children's Privacy</h2>
+        <p>ConfiCall does knowingly permit children to use the application where permitted by applicable law and where any required parental or guardian consent has been obtained.</p>
+        <p>If ConfiCall includes children within its target audience, the application, advertising systems, SDKs, data practices, and Play Console declarations must comply with the applicable Google Play Families requirements. Google requires additional safeguards for apps that include children in their target audience, including requirements concerning advertising and children's data.</p>
+        <p>Where required, ConfiCall will obtain appropriate parental or guardian consent before collecting or processing information from children.</p>
+        <p>We will not knowingly use children's information for purposes prohibited by applicable law or Google Play requirements.</p>
+
+        <h2 id="third-party-services">16. Third-Party Services</h2>
+        <p>ConfiCall can integrate third-party services and software development kits ("SDKs") to support application functionality.</p>
+        <p>Examples can include services for:</p>
+        <ul>
+          <li>Advertising</li>
+          <li>Analytics</li>
+          <li>Cloud infrastructure</li>
+          <li>Authentication</li>
+          <li>Security</li>
+          <li>Crash reporting</li>
+          <li>Communications</li>
+        </ul>
+        <p>Third-party providers can process information according to their own privacy policies and contractual obligations.</p>
+        <p>ConfiCall is responsible for reviewing third-party components used in the application and selecting services that are appropriate for the intended functionality and applicable platform requirements.</p>
+        <p>Google Play requires developers to ensure that third-party SDKs used in their applications comply with applicable User Data requirements.</p>
+
+        <h2 id="data-protection-and-privacy-by-design">17. Data Protection and Privacy by Design</h2>
+        <p>ConfiCall considers privacy and security when designing new features.</p>
+        <p>Before introducing significant functionality, we aim to evaluate:</p>
+        <ul>
+          <li>What information is required</li>
+          <li>Why it is required</li>
+          <li>How it will be used</li>
+          <li>Who needs access</li>
+          <li>How it should be protected</li>
+          <li>How long it should be retained</li>
+          <li>What choices should be provided to users</li>
+        </ul>
+        <p>We follow the principle of collecting information that is relevant and reasonably necessary for the intended feature.</p>
+
+        <h2 id="fraud-prevention-and-platform-safety">18. Fraud Prevention and Platform Safety</h2>
+        <p>ConfiCall uses appropriate information to protect users, businesses, and service providers from fraudulent or harmful activity.</p>
+        <p>This can include detecting:</p>
+        <ul>
+          <li>Fake accounts</li>
+          <li>Fake business listings</li>
+          <li>Manipulated ratings</li>
+          <li>Spam</li>
+          <li>Abusive behavior</li>
+          <li>Fraudulent service requests</li>
+          <li>Suspicious transactions</li>
+          <li>Attempts to bypass platform systems</li>
+        </ul>
+        <p>Accounts, listings, requests, ratings, or other content can be restricted, suspended, or removed when they violate applicable ConfiCall policies.</p>
+
+        <h2 id="business-and-service-provider-responsibility">19. Business and Service Provider Responsibility</h2>
+        <p>Businesses and service providers are responsible for information they submit to ConfiCall.</p>
+        <p>They must:</p>
+        <ul>
+          <li>Provide accurate information</li>
+          <li>Have authorization to represent the business</li>
+          <li>Avoid misleading users</li>
+          <li>Protect customer information</li>
+          <li>Follow applicable laws</li>
+          <li>Follow ConfiCall's platform policies</li>
+          <li>Provide services responsibly</li>
+        </ul>
+        <p>ConfiCall can verify business information and take action against listings that are fraudulent, misleading, unsafe, or otherwise violate platform requirements.</p>
+
+        <h2 id="changes-to-this-privacy-policy">20. Changes to This Privacy Policy</h2>
+        <p>ConfiCall can update this Privacy Policy when our services, technology, legal requirements, or privacy practices change.</p>
+        <p>When significant changes are made, we will provide appropriate notice where required.</p>
+        <p>The updated policy will include a revised Last Updated date.</p>
+
+        <h2 id="contact-and-privacy-requests">21. Contact and Privacy Requests</h2>
+        <p>If you have a question, concern, privacy request, or complaint relating to ConfiCall's handling of information, you can contact us through:</p>
+        <div class="notice">
+          <strong>Company:</strong> [Legal Company Name]<br />
+          <strong>Application:</strong> ConfiCall<br />
+          <strong>Privacy Email:</strong> [privacy@yourdomain.com]<br />
+          <strong>Support Email:</strong> [support@yourdomain.com]<br />
+          <strong>Website:</strong> [https://yourdomain.com]<br />
+          <strong>Address:</strong> [Registered Business Address]
+        </div>
+        <p>If applicable to your jurisdiction, ConfiCall will maintain an appropriate grievance mechanism and designated contact for privacy-related complaints.</p>
+
+        <h2 id="governing-law">22. Governing Law</h2>
+        <p>This Privacy Policy is governed by the applicable laws and regulations specified by ConfiCall's legal entity and applicable jurisdiction.</p>
+        <p>Any disputes relating to this Privacy Policy will be handled in accordance with the applicable legal and jurisdictional requirements.</p>
+        <p>[Insert your final governing law and jurisdiction after legal review.]</p>
+
+        <h2 id="your-privacy-and-conficalls-future">23. Your Privacy and ConfiCall's Future</h2>
+        <p>ConfiCall's long-term vision is to create a connected ecosystem:</p>
+        <p>📞 Caller Identification → 🏘️ Business Discovery → 🛠️ Service Requests → ⭐ Ratings & Reputation → 🚚 Delivery & Service</p>
+        <p>As new services are introduced, this Privacy Policy will be updated to accurately explain how information is handled by those services.</p>
+        <p>Our objective is straightforward: connect users with the right callers, businesses, and services while protecting information through responsible privacy and security practices.</p>
+      </div>
+
+      <!-- Table of Contents Sidebar -->
+      <aside class="toc-sidebar">
+        <button class="toc-toggle">☰ Contents</button>
+        <h3>Contents</h3>
+        <ul class="toc-list">
+          <li><a href="#information-we-collect">Information We Collect</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#account-and-profile-information">Account and Profile Information</a></li>
+          <li><a href="#caller-identification">Caller Identification</a></li>
+          <li><a href="#business-and-service-information">Business and Service Information</a></li>
+          <li><a href="#service-requests">Service Requests</a></li>
+          <li><a href="#ratings-and-feedback">Ratings and Feedback</a></li>
+          <li><a href="#how-we-use-information">How We Use Information</a></li>
+          <li><a href="#how-we-share-information">How We Share Information</a></li>
+          <li><a href="#advertising">Advertising</a></li>
+          <li><a href="#data-security-section">Data Security</a></li>
+          <li><a href="#data-retention">Data Retention</a></li>
+          <li><a href="#user-rights-and-choices">User Rights and Choices</a></li>
+          <li><a href="#account-deletion">Account Deletion</a></li>
+          <li><a href="#childrens-privacy">Children's Privacy</a></li>
+          <li><a href="#third-party-services">Third-Party Services</a></li>
+          <li><a href="#data-protection-and-privacy-by-design">Data Protection and Privacy by Design</a></li>
+          <li><a href="#fraud-prevention-and-platform-safety">Fraud Prevention and Platform Safety</a></li>
+          <li><a href="#business-and-service-provider-responsibility">Business and Service Provider Responsibility</a></li>
+          <li><a href="#changes-to-this-privacy-policy">Changes to This Privacy Policy</a></li>
+          <li><a href="#contact-and-privacy-requests">Contact and Privacy Requests</a></li>
+          <li><a href="#governing-law">Governing Law</a></li>
+          <li><a href="#your-privacy-and-conficalls-future">Your Privacy and ConfiCall's Future</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- Policy Navigation -->
+    <div class="policy-nav">
+      <a href="privacy-summary.html" class="policy-nav-prev">← Privacy Summary</a>
+      <div class="policy-nav-center">
+        <a href="index.html">Legal Center</a>
+      </div>
+      <a href="terms.html" class="policy-nav-next">Terms & Conditions →</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>ConfiCall</h4>
+        <ul>
+          <li><a href="#">Caller Identification</a></li>
+          <li><a href="#">Business Discovery</a></li>
+          <li><a href="#">Local Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy-summary.html">Privacy Summary</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Support</a></li>
+          <li><a href="#">File Complaint</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Company</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 ConfiCall. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      var main = document.querySelector("#main-content");
+      if (main) {
+        var headings = Array.prototype.slice.call(main.querySelectorAll(":scope > h2[id]"));
+        headings.forEach(function (heading) {
+          var section = document.createElement("section");
+          section.className = "policy-section";
+          section.id = heading.id;
+          heading.parentNode.insertBefore(section, heading);
+          section.appendChild(heading);
+
+          var node = section.nextSibling;
+          while (node) {
+            var next = node.nextSibling;
+            if (node.nodeType === 1 && node.matches("h2[id]")) break;
+            section.appendChild(node);
+            node = next;
+          }
+        });
+      }
+
+      var progress = document.querySelector("#policy-progress");
+      function updateProgress() {
+        if (!progress) return;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.setProperty("--progress", max > 0 ? Math.min(1, window.scrollY / max) : 0);
+      }
+      addEventListener("scroll", updateProgress, { passive:true });
+      updateProgress();
+
+      var sections = Array.prototype.slice.call(document.querySelectorAll(".policy-section"));
+      var links = Array.prototype.slice.call(document.querySelectorAll(".toc-list a"));
+
+      if ("IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold:.08 });
+        sections.forEach(function(section){ revealObserver.observe(section); });
+
+        var sectionObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (!entry.isIntersecting) return;
+            sections.forEach(function(section){ section.classList.toggle("active", section === entry.target); });
+            links.forEach(function(link) {
+              var active = link.getAttribute("href") === "#" + entry.target.id;
+              link.classList.toggle("active", active);
+              if (active) link.setAttribute("aria-current","true");
+              else link.removeAttribute("aria-current");
+            });
+          });
+        }, { rootMargin:"-20% 0px -70% 0px" });
+        sections.forEach(function(section){ sectionObserver.observe(section); });
+      } else {
+        sections.forEach(function(section){ section.classList.add("in"); });
+      }
+
+      var toc = document.querySelector(".toc-sidebar");
+      var toggle = document.querySelector(".toc-toggle");
+      if (toc && toggle) {
+        toggle.setAttribute("aria-expanded","false");
+        toggle.addEventListener("click", function() {
+          var open = toc.classList.toggle("open");
+          toggle.setAttribute("aria-expanded",open);
+        });
+        links.forEach(function(link) {
+          link.addEventListener("click", function() {
+            toc.classList.remove("open");
+            toggle.setAttribute("aria-expanded","false");
+          });
+        });
+      }
+    })();
+  </script>
+<script src="page-transition.js"></script>
+</body>
+</html>
